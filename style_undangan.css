@@ -1,0 +1,179 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: 'Playfair Display', serif;
+  background: #5a0000;
+  color: #fff;
+}
+
+/* ===== AUDIO ===== */
+audio {
+  display: none;
+}
+
+/* ===== SLIDE PEMBUKA ===== */
+.slide {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(0,0,0,.8)),
+              url('cover.jpg') center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  z-index: 999;
+}
+
+/* ===== RAPKAN SLIDE PEMBUKA ===== */
+.slide .box {
+  color: gold;
+  padding: 40px 30px;
+  max-width: 320px;
+  width: 100%;
+
+  /* kunci perapihan */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 360px;
+}
+
+.slide .box h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.slide .box h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 44px;
+  margin-bottom: 15px;
+}
+
+.slide .box p {
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* tombol selalu di bawah */
+.slide .box button {
+  margin-top: auto;
+}
+
+
+/* ===== UNDANGAN ===== */
+.invitation {
+  display: none;
+  max-width: 420px;
+  margin: auto;
+  padding-bottom: 40px;
+}
+
+/* ===== FOTO SLIDESHOW ===== */
+.photo {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.photo img {
+  width: 100%;
+  max-width: 320px;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 25px;
+  border: 3px solid white;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.photo img.show {
+  opacity: 1;
+}
+
+/* ===== CONTENT ===== */
+.content {
+  padding: 25px;
+  text-align: center;
+}
+
+.ribbon {
+  background: gold;
+  color: #000;
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.content h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  margin: 15px 0;
+  color: gold;
+}
+
+.subtitle {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.date {
+  margin: 20px 0;
+  font-weight: bold;
+  color: gold;
+}
+
+/* ===== EVENT BOX ===== */
+.box {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.event {
+  flex: 1;
+  background: #1c1c1c;
+  border: 1px solid gold;
+  border-radius: 15px;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.event h4 {
+  margin-bottom: 5px;
+  color: gold;
+}
+
+/* ===== BUTTON ===== */
+button {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: gold;
+  color: #000;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #ccc;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width: 480px) {
+  .box {
+    flex-direction: column;
+  }
+}
